@@ -1,0 +1,268 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    background: linear-gradient(
+        135deg,
+        #ffc2d1,
+        #ff8fab,
+        #f4a6d7
+    );
+
+    font-family: 'Segoe UI', Arial, sans-serif;
+    text-align: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px;
+}
+
+.contenedor-amor {
+    width: 100%;
+    max-width: 650px;
+
+    background: rgba(255, 255, 255, 0.85);
+
+    padding: 45px 30px;
+    border-radius: 35px;
+
+    box-shadow: 0 15px 40px rgba(150, 30, 80, 0.2);
+
+    animation: aparecer 1s ease;
+}
+
+
+
+h1 {
+    color: #e63970;
+    font-size: 48px;
+    margin-bottom: 20px;
+
+    text-shadow: 2px 3px 5px rgba(230, 57, 112, 0.2);
+}
+
+
+.mensaje-amor {
+    color: #9d4266;
+    font-size: 25px;
+    margin-bottom: 35px;
+}
+
+
+.corazones {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 25px;
+    margin: 40px 0;
+}
+
+.corazones span {
+    display: inline-block;
+    font-size: 50px;
+
+    animation: saltar 1s infinite alternate ease-in-out;
+}
+
+
+
+.corazones span:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.corazones span:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.corazones span:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+.corazones span:nth-child(4) {
+    animation-delay: 0.6s;
+}
+
+.corazones span:nth-child(5) {
+    animation-delay: 0.8s;
+}
+
+
+
+@keyframes saltar {
+    from {
+        transform: translateY(0) rotate(-5deg);
+    }
+
+    to {
+        transform: translateY(-25px) rotate(5deg);
+    }
+}
+
+
+
+.carta {
+    background: #fff0f5;
+
+    padding: 25px;
+    border-radius: 25px;
+
+    border: 2px solid #ffc2d1;
+
+    margin: 30px 0;
+
+    box-shadow: 0 5px 15px rgba(200, 70, 120, 0.1);
+}
+
+.carta h2 {
+    color: #d6336c;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.carta p {
+    color: #85405d;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.carta .frase-final {
+    color: #e63970;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+
+
+.volver {
+    display: inline-block;
+
+    background: linear-gradient(45deg, #ff477e, #e63970);
+
+    color: white;
+    padding: 15px 30px;
+
+    border-radius: 50px;
+    text-decoration: none;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    box-shadow: 0 6px 15px rgba(230, 57, 112, 0.3);
+
+    transition: all 0.3s ease;
+}
+
+.volver:hover {
+    transform: translateY(-5px) scale(1.05);
+
+    box-shadow: 0 10px 20px rgba(230, 57, 112, 0.4);
+}
+
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .contenedor-amor {
+        padding: 30px 18px;
+    }
+
+    h1 {
+        font-size: 35px;
+    }
+
+    .mensaje-amor {
+        font-size: 20px;
+    }
+
+    .corazones {
+        gap: 15px;
+    }
+
+    .corazones span {
+        font-size: 38px;
+    }
+
+    .carta h2 {
+        font-size: 21px;
+    }
+
+    .carta p {
+        font-size: 16px;
+    }
+}
+
+/* ZONA DEL NOMBRE */
+
+.zona-nombre {
+    background: #fff0f5;
+    padding: 25px;
+    margin: 30px 0;
+    border-radius: 25px;
+    border: 2px dashed #ff8fab;
+}
+
+.zona-nombre h2 {
+    color: #d6336c;
+    margin-bottom: 15px;
+}
+
+.zona-nombre p {
+    color: #85405d;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.zona-nombre input {
+    padding: 13px;
+    width: 100%;
+    max-width: 300px;
+    border: 2px solid #ffc2d1;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 16px;
+    outline: none;
+}
+
+.zona-nombre input:focus {
+    border-color: #e63970;
+}
+
+.zona-nombre button {
+    display: block;
+    margin: 15px auto 0;
+    padding: 13px 25px;
+    background: #e63970;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.zona-nombre button:hover {
+    transform: scale(1.05);
+    background: #c9184a;
+}

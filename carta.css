@@ -1,0 +1,120 @@
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 30px 15px;
+
+    background: linear-gradient(
+        135deg,
+        #ffc2d1,
+        #ffe5ec,
+        #ffb3c6
+    );
+
+    font-family: Georgia, serif;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* TITULO PRINCIPAL */
+h1 {
+    max-width: 650px;
+    color: #c9184a;
+    font-size: 32px;
+    margin-bottom: 25px;
+    text-shadow: 2px 2px 5px #ffb3c6;
+}
+
+/* TITULO SECUNDARIO */
+h2 {
+    color: #e63970;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+/* PÁRRAFOS */
+p {
+    max-width: 600px;
+    color: #754052;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* DECORACIÓN DE LA CARTA */
+body::before {
+    content: "💗 💕 💗";
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+/* FIRMA */
+p:last-of-type {
+    color: #c9184a;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+/* BOTÓN PARA VOLVER */
+a {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 28px;
+
+    background: #e63970;
+    color: white;
+
+    text-decoration: none;
+    border-radius: 30px;
+
+    font-size: 16px;
+    box-shadow: 0 5px 12px rgba(180, 50, 100, 0.2);
+
+    transition: 0.3s;
+}
+
+a:hover {
+    background: #c9184a;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 15px rgba(180, 50, 100, 0.3);
+}
+
+/* ANIMACIÓN DE ENTRADA */
+h1, h2, p, a {
+    animation: aparecer 0.8s ease both;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* DISEÑO PARA CELULARES */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+}

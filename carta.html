@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu carta especial</title>
+
+    <link rel="stylesheet" href="carta.css">
+</head>
+
+<body>
+
+    <h1>¡Esta carta es para ti, <span id="nombre"></span>! 💗</h1>
+
+    <h2>Un mensaje especial 💌</h2>
+
+    <p>
+        Quiero recordarte que eres una persona muy especial.
+        Espero que nunca te falten motivos para sonreír.
+        Te deseo muchísimas cosas bonitas.
+    </p>
+
+    <p>Con mucho cariño ❤️</p>
+
+    <a href="corazon.html">Volver a los corazones</a>
+
+    <script>
+        const parametros = new URLSearchParams(window.location.search);
+
+        const nombre = parametros.get("nombre");
+
+        document.getElementById("nombre").textContent =
+            nombre ? nombre.trim() : "persona especial";
+    </script>
+
+</body>
+</html>
